@@ -1,0 +1,27 @@
+{
+  "name": "sourced-ai",
+  "version": "1.0.0",
+  "description": "AI-powered Quantity Surveyor",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "jspdf": "^4.0.0",
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "25.0.6",
+    "@types/react": "19.2.8",
+    "typescript": "5.9.3"
+  }
+}
